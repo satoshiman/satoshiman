@@ -33,9 +33,29 @@
 - 🚀 Founder @ **DriLabs** - shipping AI products & open-source dev tools
 - 🤖 Building **[Everwise.study](https://everwise.study)** solo - AI microlearning platform (web + mobile, multi-provider LLM pipeline)
 - 🛠️ Author of **[mdsvr](https://mdsvr.js.org)**, **[kubechart](https://satoshiman.github.io/kubechart/)**, **[rag-cli](https://github.com/satoshiman/rag-cli)**
+- 🧠 Creator of **[Context as an Asset](https://github.com/satoshiman/context-as-an-asset)** - a 5-level doc hierarchy workflow for developer-agent collaboration
 - 👾 Fun fact: I shipped a Pac-Man blockchain game ([Pepacman](https://pepacman.com)) - scroll down to watch Pac-Man eat my commits
 - 📍 Ho Chi Minh City, Vietnam
 - 📫 [vuongtr56@gmail.com](mailto:vuongtr56@gmail.com) · [vuongdev.vercel.app](https://vuongdev.vercel.app) · [LinkedIn](https://www.linkedin.com/in/truongngocvuong/)
+
+---
+
+### 🧠 Original Methodology: Context as an Asset
+
+> A workflow I created for developer ↔ code-agent collaboration: a 5-level document hierarchy that keeps agents aligned with human decisions instead of rediscovering them every session.
+
+```
+BDR  →  ADR  →  Plan  →  Codebase  →  Logs
+```
+
+- 📦 Starter kit (AGENTS.md rulebook, event log tool, record templates): **[satoshiman/context-as-an-asset](https://github.com/satoshiman/context-as-an-asset)**
+- 🟢 Live deployment: **[fluent](https://github.com/satoshiman/fluent)** - a real-time transcription app built entirely under this workflow in one working day
+
+<div align="center">
+
+<a href="https://github.com/satoshiman/context-as-an-asset"><img src="https://github-readme-stats.vercel.app/api/pin/?username=satoshiman&repo=context-as-an-asset&theme=github_dark&hide_border=true" /></a>
+
+</div>
 
 ---
 
@@ -118,7 +138,11 @@
 
 <div align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random Dev Quote" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=github" />
+  <source media="(prefers-color-scheme: light)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light" />
+  <img alt="Random Dev Quote" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=github" />
+</picture>
 
 </div>
 
