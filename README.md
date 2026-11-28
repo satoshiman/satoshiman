@@ -92,10 +92,10 @@ BDR  →  ADR  →  Plan  →  Codebase  →  Logs
 
 <div align="center">
 
-<a href="https://github.com/satoshiman/mdsvr"><img src="https://github-readme-stats.vercel.app/api/pin/?username=satoshiman&repo=mdsvr&theme=github_dark&hide_border=true" /></a>
-<a href="https://github.com/satoshiman/kubechart"><img src="https://github-readme-stats.vercel.app/api/pin/?username=satoshiman&repo=kubechart&theme=github_dark&hide_border=true" /></a>
-<a href="https://github.com/satoshiman/rag-cli"><img src="https://github-readme-stats.vercel.app/api/pin/?username=satoshiman&repo=rag-cli&theme=github_dark&hide_border=true" /></a>
-<a href="https://github.com/satoshiman/system-vibe"><img src="https://github-readme-stats.vercel.app/api/pin/?username=satoshiman&repo=system-vibe&theme=github_dark&hide_border=true" /></a>
+<a href="https://github.com/satoshiman/mdsvr"><img src="https://github-readme-stats.vercel.app/api/pin/?username=satoshiman&repo=mdsvr&theme=github_dark&hide_border=true&description_lines_count=3" /></a>
+<a href="https://github.com/satoshiman/kubechart"><img src="https://github-readme-stats.vercel.app/api/pin/?username=satoshiman&repo=kubechart&theme=github_dark&hide_border=true&description_lines_count=3" /></a>
+<a href="https://github.com/satoshiman/rag-cli"><img src="https://github-readme-stats.vercel.app/api/pin/?username=satoshiman&repo=rag-cli&theme=github_dark&hide_border=true&description_lines_count=3" /></a>
+<a href="https://github.com/satoshiman/system-vibe"><img src="https://github-readme-stats.vercel.app/api/pin/?username=satoshiman&repo=system-vibe&theme=github_dark&hide_border=true&description_lines_count=3" /></a>
 
 </div>
 
@@ -110,9 +110,9 @@ BDR  →  ADR  →  Plan  →  Codebase  →  Logs
 
 <img src="https://streak-stats.demolab.com?user=satoshiman&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=satoshiman&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=satoshiman&theme=github_dark" alt="Profile Details" />
 
-<img src="https://github-profile-trophy.vercel.app/?username=satoshiman&theme=gitdimmed&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub Trophies" />
+<img src="https://github-trophies.vercel.app/?username=satoshiman&theme=onedark" alt="GitHub Trophies" />
 
 </div>
 
@@ -128,20 +128,6 @@ BDR  →  ADR  →  Plan  →  Codebase  →  Logs
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/satoshiman/satoshiman/output/pacman-contribution-graph-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/satoshiman/satoshiman/output/pacman-contribution-graph.svg" />
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/satoshiman/satoshiman/output/pacman-contribution-graph-dark.svg" />
-</picture>
-
-</div>
-
----
-
-### ✍️ Dev Quote
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=github" />
-  <source media="(prefers-color-scheme: light)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light" />
-  <img alt="Random Dev Quote" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=github" />
 </picture>
 
 </div>
