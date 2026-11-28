@@ -1,14 +1,12 @@
+<!-- Wave Header -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=58A6FF&height=160&section=header&text=The%20Builder&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Hard%20work%20pays%20off!&descAlignY=58&descSize=16" />
+
 <div align="center">
 
 <!-- Typing SVG -->
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=100&lines=Hi+%F0%9F%91%8B+I%27m+Vuong;Fullstack+Developer+%7C+AI+Product+Engineer" alt="Typing SVG" /></a>
-
-<br/>
-
-<!-- Tokscale Stats -->
-
-[![Tokscale Stats](https://tokscale.ai/api/embed/satoshiman/svg)](https://tokscale.ai/u/satoshiman)
 
 </div>
 
@@ -35,6 +33,7 @@
 - 🚀 Founder @ **DriLabs** - shipping AI products & open-source dev tools
 - 🤖 Building **[Everwise.study](https://everwise.study)** solo - AI microlearning platform (web + mobile, multi-provider LLM pipeline)
 - 🛠️ Author of **[mdsvr](https://mdsvr.js.org)**, **[kubechart](https://satoshiman.github.io/kubechart/)**, **[rag-cli](https://github.com/satoshiman/rag-cli)**
+- 👾 Fun fact: I shipped a Pac-Man blockchain game ([Pepacman](https://pepacman.com)) - scroll down to watch Pac-Man eat my commits
 - 📍 Ho Chi Minh City, Vietnam
 - 📫 [vuongtr56@gmail.com](mailto:vuongtr56@gmail.com) · [vuongdev.vercel.app](https://vuongdev.vercel.app) · [LinkedIn](https://www.linkedin.com/in/truongngocvuong/)
 
@@ -91,6 +90,36 @@
 
 <img src="https://streak-stats.demolab.com?user=satoshiman&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
 
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=satoshiman&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=satoshiman&theme=gitdimmed&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub Trophies" />
+
+</div>
+
+---
+
+### 👾 Pac-Man Mode
+
+*I built [Pepacman](https://pepacman.com), a Pac-Man game on-chain - so it felt right to let Pac-Man eat my commits too.*
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/satoshiman/satoshiman/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/satoshiman/satoshiman/output/pacman-contribution-graph.svg" />
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/satoshiman/satoshiman/output/pacman-contribution-graph-dark.svg" />
+</picture>
+
+</div>
+
+---
+
+### ✍️ Dev Quote
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random Dev Quote" />
+
 </div>
 
 ---
@@ -104,3 +133,7 @@
 ![](https://komarev.com/ghpvc/?username=satoshiman&color=58A6FF&style=flat-square&label=Profile+Views)
 
 </div>
+
+<!-- Wave Footer -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=58A6FF&height=100&section=footer" />

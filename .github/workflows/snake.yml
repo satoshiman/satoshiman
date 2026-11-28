@@ -1,4 +1,4 @@
-name: Generate Snake
+name: Generate Contribution Games
 
 on:
   schedule:
@@ -11,7 +11,7 @@ on:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 20
     permissions:
       contents: write
     steps:
@@ -21,6 +21,12 @@ jobs:
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
+
+      - uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: satoshiman
+          games: "pacman"
+
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
